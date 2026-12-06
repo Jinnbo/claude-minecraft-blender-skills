@@ -1,0 +1,12 @@
+{
+  "name": "minecraft-blender-skills",
+  "owner": { "name": "Jinnbo" },
+  "description": "Make Minecraft videos in Blender with Claude.",
+  "plugins": [
+    {
+      "name": "minecraft-blender-video",
+      "source": "./",
+      "description": "Make any kind of Minecraft video in Blender from a prompt: stories, fights, trailers, build showcases, time-lapses and thumbnails."
+    }
+  ]
+}

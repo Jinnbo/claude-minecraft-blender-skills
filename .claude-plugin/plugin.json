@@ -1,0 +1,9 @@
+{
+  "name": "minecraft-blender-video",
+  "description": "Make any kind of Minecraft video in Blender from a prompt: stories, fights, trailers, build showcases, time-lapses and thumbnails.",
+  "author": { "name": "Jinnbo" },
+  "homepage": "https://github.com/Jinnbo/claude-minecraft-blender-skills",
+  "repository": "https://github.com/Jinnbo/claude-minecraft-blender-skills",
+  "license": "MIT",
+  "keywords": ["minecraft", "blender", "animation", "video", "3d", "shorts"]
+}

@@ -1,0 +1,11 @@
+# Minecraft-derived and generated files: rebuilt locally, never committed
+cache/
+frames/
+*.blend
+*.blend1
+plate.mp4
+*.mp4
+edl.json
+plates.json
+__pycache__/
+.DS_Store
