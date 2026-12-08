@@ -3,7 +3,7 @@
 Make Minecraft videos in Blender by asking Claude Code (or any agent that reads `SKILL.md` files). It uses real game
 blocks, structures and skins, animates players and mobs, and renders finished shots. You don't need to open Blender.
 
-![Minecraft shots made with this skill: a story, a night fight, a creeper explosion and a hut building itself](docs/demo.gif)
+![Minecraft shots made with this skill: a story, a night fight, a creeper explosion and a hut building itself](docs/demo.webp)
 
 *Left and middle: a finished story short made with this engine. Right: the example shots included in the template.*
 
